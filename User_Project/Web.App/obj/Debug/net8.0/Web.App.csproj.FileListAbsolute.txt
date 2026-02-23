@@ -1,0 +1,15 @@
+C:\Users\Lenovo\source\repos\User_Project\Web.App\obj\Debug\net8.0\Web.App.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\User_Project\Web.App\obj\Debug\net8.0\Web.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\source\repos\User_Project\Web.App\obj\Debug\net8.0\Web.App.AssemblyInfoInputs.cache
+C:\Users\Lenovo\source\repos\User_Project\Web.App\obj\Debug\net8.0\Web.App.AssemblyInfo.cs
+C:\Users\Lenovo\source\repos\User_Project\Web.App\obj\Debug\net8.0\Web.App.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\User_Project\Web.App\bin\Debug\net8.0\Web.App.deps.json
+C:\Users\Lenovo\source\repos\User_Project\Web.App\bin\Debug\net8.0\Web.App.dll
+C:\Users\Lenovo\source\repos\User_Project\Web.App\bin\Debug\net8.0\Web.App.pdb
+C:\Users\Lenovo\source\repos\User_Project\Web.App\bin\Debug\net8.0\Web.Core.dll
+C:\Users\Lenovo\source\repos\User_Project\Web.App\bin\Debug\net8.0\Web.Core.pdb
+C:\Users\Lenovo\source\repos\User_Project\Web.App\obj\Debug\net8.0\Web.App.csproj.Up2Date
+C:\Users\Lenovo\source\repos\User_Project\Web.App\obj\Debug\net8.0\Web.App.dll
+C:\Users\Lenovo\source\repos\User_Project\Web.App\obj\Debug\net8.0\refint\Web.App.dll
+C:\Users\Lenovo\source\repos\User_Project\Web.App\obj\Debug\net8.0\Web.App.pdb
+C:\Users\Lenovo\source\repos\User_Project\Web.App\obj\Debug\net8.0\ref\Web.App.dll

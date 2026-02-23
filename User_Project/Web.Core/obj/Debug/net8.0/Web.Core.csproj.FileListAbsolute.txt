@@ -1,0 +1,12 @@
+C:\Users\Lenovo\source\repos\User_Project\Web.Core\bin\Debug\net8.0\Web.Core.deps.json
+C:\Users\Lenovo\source\repos\User_Project\Web.Core\bin\Debug\net8.0\Web.Core.dll
+C:\Users\Lenovo\source\repos\User_Project\Web.Core\bin\Debug\net8.0\Web.Core.pdb
+C:\Users\Lenovo\source\repos\User_Project\Web.Core\obj\Debug\net8.0\Web.Core.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\User_Project\Web.Core\obj\Debug\net8.0\Web.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\source\repos\User_Project\Web.Core\obj\Debug\net8.0\Web.Core.AssemblyInfoInputs.cache
+C:\Users\Lenovo\source\repos\User_Project\Web.Core\obj\Debug\net8.0\Web.Core.AssemblyInfo.cs
+C:\Users\Lenovo\source\repos\User_Project\Web.Core\obj\Debug\net8.0\Web.Core.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\User_Project\Web.Core\obj\Debug\net8.0\Web.Core.dll
+C:\Users\Lenovo\source\repos\User_Project\Web.Core\obj\Debug\net8.0\refint\Web.Core.dll
+C:\Users\Lenovo\source\repos\User_Project\Web.Core\obj\Debug\net8.0\Web.Core.pdb
+C:\Users\Lenovo\source\repos\User_Project\Web.Core\obj\Debug\net8.0\ref\Web.Core.dll
